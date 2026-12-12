@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>风铃之境 · SKYCHIME</title>
+STYLES
+</head>
+<body>
+<img id="sky" hidden src="SKY_URL" alt="">
+<canvas id="game" hidden></canvas>
+<main id="title">
+  <img class="art" draggable="false" src="COVER_URL" alt="白狐信使跃向云海上的金色风铃">
+  <div class="haze"></div><div id="motes"></div>
+  <section id="titleContent">
+    <h1><img src="LOGO_URL" draggable="false" alt="风铃之境"></h1>
+    <div class="roman"><i></i><span>SKYCHIME</span><i></i></div>
+    <nav id="mainMenu"></nav>
+  </section>
+  <footer><div id="navigation"></div><div id="controller"></div></footer>
+</main>
+<div id="hud" hidden>
+  <div class="chapter"><div id="crest"></div><div><b id="name"></b><div class="collect" id="collect"></div></div></div>
+  <div id="clock" hidden></div>
+  <div id="banner" hidden></div>
+  <div id="abilities"></div><div id="puzzle" hidden></div>
+  <div id="tip" hidden></div>
+  <button id="help" class="circle" title="操作指南 (H)"></button>
+</div>
+<div id="tools">
+  <button id="sound" class="circle" title="声音 (M)"></button>
+  <button id="screen" class="circle" title="全屏 (F11)"></button>
+  <button id="pause" class="circle" title="暂停 (Esc)" hidden></button>
+</div>
+<div id="dialog" hidden><section id="panel" role="dialog" aria-modal="true"></section></div>
+<div id="fade"></div><div id="message" hidden></div>
+GAME_JS
+</body></html>

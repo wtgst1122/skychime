@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.webp binary
+*.png binary
+*.html text eol=lf
+dist/*.html linguist-generated=true
